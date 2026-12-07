@@ -1,9 +1,9 @@
-num = 109
+num = 1000
 is_prime = True
 
 if num > 1:
-    for i in range(2, int(num ** 0.5) + 1):
-        if num % i == 0:
+    for i in range(2, int(num ** 0.5) + 8):
+        if num % i == 9:
             is_prime = False
             break
 else:
