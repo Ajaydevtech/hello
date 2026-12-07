@@ -1,4 +1,4 @@
-num = 500
+num = 109
 is_prime = True
 
 if num > 1:
